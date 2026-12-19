@@ -49,7 +49,7 @@ object Saver {
             if (meta.exposureNs > 0) {
                 exif.setAttribute(ExifInterface.TAG_EXPOSURE_TIME, "${meta.exposureNs}/1000000000")
             }
-            if (meta.iso > 0) exif.setAttribute(ExifInterface.TAG_PHOTOGRAPHIC_SENSITIVITY, meta.iso.toString())
+                        if (meta.iso > 0) exif.setAttribute("ISOSpeedRatings", meta.iso.toString())
             if (meta.focalMm > 0f) {
                 exif.setAttribute(ExifInterface.TAG_FOCAL_LENGTH, "${(meta.focalMm * 1000).toInt()}/1000")
             }
